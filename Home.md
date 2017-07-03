@@ -12,7 +12,7 @@ In detail, the following functions are implemented:
 - blstheta :  Theta sensitivities for European Options.
 - blsvega  :  Vega sensitivities for European Options.
 - blsrho   :  Rho sensitivities for European Options.
-- blsimpv  :  Implied Volatility for European Options (using Brent method from Optim.jl package).
+- blsimpv  :  Implied Volatility for European Options (using Brent method).
 
 The module has been tested for Real Numbers, Complex Numbers, Dual Numbers, and HyperDual Numbers.
 
