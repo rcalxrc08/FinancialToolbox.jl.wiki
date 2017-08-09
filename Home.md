@@ -1,4 +1,4 @@
-# Welcome to the FinancialModule.jl wiki!
+# Welcome to the FinancialToolbox.jl wiki!
 ## Aim of the Module:
 This module is built in order to provide some missing functionalities of the Julia Language, specifically provides
 some functions that are contained in the Matlab Financial Toolbox regarding the Black & Scholes Model.
